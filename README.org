@@ -4,6 +4,6 @@ A library for autoloading similar to Emacs autoload.
 
 |---------+------------------------------------------------------------|
 | source  | git:https://github.com/melisgl/autoload.git               |
-| commit  | ab287f2                                                    |
+| commit  | 38c871f                                                    |
 | systems | autoload autoload-doc                                     |
 |---------+------------------------------------------------------------|
